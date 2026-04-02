@@ -4,12 +4,12 @@ Markdown
 Arquitecto formulador de proyectos públicos en Colombia.
 
 ## Formación académica
-Arquitecto – Universidad ____________ (Año de grado: ______)
+Arquitecto – Universidad cesmag (Año de grado agosto 2012
 
 ## Experiencia
 - Formulación de proyectos – Alcaldía de Samaniego
 - Formulación de proyectos – Hospital de Samaniego
-
+- Constructor de edificios de interes social edificio Sahdday, edificio shofar, edificio zafiro, edificio Baruch, 50 familias reciben subsidios de vivienda entre los años 2017 y 2022
 ## Enfoque
 Consultoría y formulación de proyectos de infraestructura, vías y equipamientos públicos.
 # Formulación de Proyectos de Inversión Pública – Arq. Damián Fernando Ibarra Díaz
