@@ -1,4 +1,17 @@
+Markdown
+# Arq. Damián Fernando Ibarra Díaz
 
+Arquitecto formulador de proyectos públicos en Colombia.
+
+## Formación académica
+Arquitecto – Universidad ____________ (Año de grado: ______)
+
+## Experiencia
+- Formulación de proyectos – Alcaldía de Samaniego
+- Formulación de proyectos – Hospital de Samaniego
+
+## Enfoque
+Consultoría y formulación de proyectos de infraestructura, vías y equipamientos públicos.
 # Formulación de Proyectos de Inversión Pública – Arq. Damián Fernando Ibarra Díaz
 
 Arquitecto con experiencia en formulación y estructuración de proyectos para entidades públicas en Samaniego, Nariño, Colombia.
